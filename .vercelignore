@@ -1,0 +1,6 @@
+# Local tooling and sources that should not be served
+.claude
+cv.html
+_headers
+src
+README.md
