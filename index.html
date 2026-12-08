@@ -518,9 +518,8 @@ html.paused *,html.paused *::before,html.paused *::after,.js [data-anim]:not(.vi
 .totop:hover{border-color:var(--accent-2);background:rgba(249,115,22,.12);transform:translateY(-3px)}
 
 /* ---------- page frame ---------- */
-html,body{background:#fff}
-.frame{position:relative;background:var(--bg);margin:16px 18px;border-radius:14px;overflow:clip;box-shadow:0 8px 18px -8px rgba(10,12,25,.45)}
-@media (max-width:1023px){.frame{margin:0;border-radius:0;box-shadow:none}}
+html,body{background:var(--bg)}
+.frame{position:relative;background:var(--bg);overflow:clip}
 
 /* ---------- motion ---------- */
 @keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
